@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Đăng ký CLB</title>
+</head>
+
+<body>
+    <h1>Đăng ký tham gia Câu lạc bộ Công nghệ số</h1>
+
+    <form action="#" method="POST">
+        <label for="hoten">Họ tên:</label>
+        <input type="text" id="hoten" name="hoten"><br><br>
+
+        <label for="lop">Lớp:</label>
+        <select id="lop" name="lop">
+            <option value="10">10</option>
+            <option value="11">11</option>
+            <option value="12">12</option>
+        </select><br><br>
+
+        <label>Giới tính:</label>
+        <input type="radio" id="nam" name="gioitinh" value="nam">
+        <label for="nam">Nam</label>
+        <input type="radio" id="nu" name="gioitinh" value="nu">
+        <label for="nu">Nữ</label>
+        <input type="radio" id="khac" name="gioitinh" value="khac">
+        <label for="khac">Khác</label><br><br>
+
+        <label>Sở thích công nghệ:</label><br>
+        <input type="checkbox" id="web" name="sothich" value="web">
+        <label for="web">Web</label>
+        <input type="checkbox" id="ai" name="sothich" value="ai">
+        <label for="ai">AI</label>
+        <input type="checkbox" id="robotics" name="sothich" value="robotics">
+        <label for="robotics">Robotics</label>
+        <input type="checkbox" id="iot" name="sothich" value="iot">
+        <label for="iot">IoT</label><br><br>
+
+        <label for="lydo">Lý do tham gia:</label><br>
+        <textarea id="lydo" name="lydo" rows="4" cols="50"></textarea><br><br>
+
+        <label for="avatar">Chọn ảnh đại diện:</label>
+        <input type="file" id="avatar" name="avatar"><br><br>
+
+        <input type="submit" value="Đăng ký">
+        <input type="reset" value="Làm lại">
+    </form>
+
+    <br>
+    <a href="index.html">Quay lại Trang chủ</a>
+</body>
+
+</html>

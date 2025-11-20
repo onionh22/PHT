@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Thanh toán phí CLB</title>
+</head>
+
+<body>
+    <h1>Thanh toán phí sinh hoạt CLB</h1>
+
+    <form action="#" method="POST">
+        <fieldset>
+            <legend>Thông tin cá nhân</legend>
+            <label for="hoten">Họ tên:</label>
+            <input type="text" id="hoten" name="hoten"><br><br>
+
+            <label for="sdt">Số điện thoại:</label>
+            <input type="tel" id="sdt" name="sdt"><br><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email"><br><br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Phương thức thanh toán</legend>
+            <input type="radio" id="ck" name="pttt" value="chuyenkhoan">
+            <label for="ck">Chuyển khoản</label><br>
+
+            <input type="radio" id="momo" name="pttt" value="momo">
+            <label for="momo">Ví MoMo</label><br>
+
+            <input type="radio" id="tienmat" name="pttt" value="tienmat">
+            <label for="tienmat">Tiền mặt</label><br><br>
+
+            <label for="sothe">Số thẻ:</label>
+            <input type="text" id="sothe" name="sothe"><br><br>
+
+            <label for="ngayhethan">Ngày hết hạn:</label>
+            <input type="text" id="ngayhethan" name="ngayhethan"><br><br>
+        </fieldset>
+        <br>
+
+        <fieldset>
+            <legend>Thông tin phí</legend>
+            <p>Phí sinh hoạt CLB: 50.000đ/tháng</p>
+        </fieldset>
+        <br>
+
+        <input type="submit" value="Xác nhận thanh toán">
+    </form>
+</body>
+
+</html>
