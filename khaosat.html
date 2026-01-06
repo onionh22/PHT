@@ -4,45 +4,86 @@
 <head>
     <meta charset="UTF-8">
     <title>Khảo sát nhu cầu</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <h1>Phiếu khảo sát nhu cầu tham gia CLB</h1>
+    <div class="container">
+        <h1>Phiếu khảo sát nhu cầu tham gia CLB</h1>
 
-    <form action="#" method="POST">
-        <p>1. Bạn có muốn tham gia các hoạt động trải nghiệm AI không?</p>
-        <input type="radio" id="co" name="cau1" value="co">
-        <label for="co">Có</label>
-        <input type="radio" id="khong" name="cau1" value="khong">
-        <label for="khong">Không</label><br>
+        <ul class="main-nav">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="gioithieu.html">Giới thiệu</a></li>
+            <li><a href="dangky.html">Đăng ký</a></li>
+            <li><a href="khaosat.html">Khảo sát</a></li>
+            <li><a href="hoatdong.html">Hoạt động</a></li>
+            <li><a href="thanhtoan.html">Thanh toán</a></li>
+        </ul>
 
-        <p>2. Bạn đang sử dụng thiết bị nào để học CNTT?</p>
-        <input type="checkbox" id="dt" name="cau2" value="dienthoai">
-        <label for="dt">Điện thoại</label>
-        <input type="checkbox" id="laptop" name="cau2" value="laptop">
-        <label for="laptop">Laptop</label>
-        <input type="checkbox" id="mtb" name="cau2" value="maytinhbang">
-        <label for="mtb">Máy tính bảng</label>
-        <input type="checkbox" id="khac" name="cau2" value="khac">
-        <label for="khac">Khác</label><br>
+        <div class="md-card">
+            <div class="md-card-content">
+                <form action="#" method="POST" class="modern-form">
+                    <fieldset class="form-section">
+                        <legend>Nhu cầu & Sở thích</legend>
+                        <div class="form-group">
+                            <p class="question-label">1. Bạn có muốn tham gia các hoạt động trải nghiệm AI không?</p>
+                            <div class="radio-group-container">
+                                <label class="radio-label">
+                                    <input type="radio" id="co" name="cau1" value="co">
+                                    <span>Có</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" id="khong" name="cau1" value="khong">
+                                    <span>Không</span>
+                                </label>
+                            </div>
+                        </div>
 
-        <p>3. Mức độ hứng thú với CLB:</p>
-        <select name="cau3">
-            <option value="1">1</option>
-            <option value="2">2</option>
-            <option value="3">3</option>
-            <option value="4">4</option>
-            <option value="5">5</option>
-        </select><br>
+                        <div class="form-group">
+                            <p class="question-label">2. Mức độ hứng thú với CLB:</p>
+                            <select name="cau3">
+                                <option value="5">Rất hứng thú (5)</option>
+                                <option value="4">Hứng thú (4)</option>
+                                <option value="3">Bình thường (3)</option>
+                                <option value="2">Ít hứng thú (2)</option>
+                                <option value="1">Không hứng thú (1)</option>
+                            </select>
+                        </div>
+                    </fieldset>
 
-        <p>4. Góp ý cho CLB:</p>
-        <textarea name="cau4" rows="4" cols="50"></textarea><br><br>
+                    <fieldset class="form-section">
+                        <legend>Thiết bị & Đóng góp</legend>
+                        <div class="form-group">
+                            <p class="question-label">3. Bạn đang sử dụng thiết bị nào?</p>
+                            <div class="checkbox-group-container">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="dt" name="cau2" value="dienthoai">
+                                    <span>Điện thoại</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="laptop" name="cau2" value="laptop">
+                                    <span>Laptop</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="mtb" name="cau2" value="maytinhbang">
+                                    <span>Máy tính bảng</span>
+                                </label>
+                            </div>
+                        </div>
 
-        <input type="submit" value="Gửi phiếu">
-    </form>
+                        <div class="form-group">
+                            <p class="question-label">4. Góp ý cho CLB:</p>
+                            <textarea name="cau4" rows="3" placeholder="Ý kiến của bạn..."></textarea>
+                        </div>
+                    </fieldset>
 
-    <br>
-    <a href="index.html">Quay lại Trang chủ</a>
+                    <div class="form-actions">
+                        <input type="submit" value="Gửi phiếu khảo sát">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>

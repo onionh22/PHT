@@ -4,52 +4,111 @@
 <head>
     <meta charset="UTF-8">
     <title>Đăng ký CLB</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <h1>Đăng ký tham gia Câu lạc bộ Công nghệ số</h1>
+    <div class="container">
+        <h1>Đăng ký tham gia Câu lạc bộ Công nghệ số</h1>
 
-    <form action="#" method="POST">
-        <label for="hoten">Họ tên:</label>
-        <input type="text" id="hoten" name="hoten"><br><br>
+        <ul class="main-nav">
+            <li><a href="index.html">Trang chủ</a></li>
+            <li><a href="gioithieu.html">Giới thiệu</a></li>
+            <li><a href="dangky.html">Đăng ký</a></li>
+            <li><a href="khaosat.html">Khảo sát</a></li>
+            <li><a href="hoatdong.html">Hoạt động</a></li>
+            <li><a href="thanhtoan.html">Thanh toán</a></li>
+        </ul>
 
-        <label for="lop">Lớp:</label>
-        <select id="lop" name="lop">
-            <option value="10">10</option>
-            <option value="11">11</option>
-            <option value="12">12</option>
-        </select><br><br>
+        <div class="md-card">
+            <div class="md-card-content">
+                <form action="#" method="POST" class="modern-form">
+                    <fieldset class="form-section">
+                        <legend>Thông tin cá nhân</legend>
+                        <div class="form-row">
+                            <div class="form-group half-width">
+                                <label for="hoten">Họ tên</label>
+                                <input type="text" id="hoten" name="hoten" placeholder="Nhập họ và tên của bạn">
+                            </div>
+                            <div class="form-group half-width">
+                                <label for="lop">Lớp</label>
+                                <select id="lop" name="lop">
+                                    <option value="10">Lớp 10</option>
+                                    <option value="11">Lớp 11</option>
+                                    <option value="12">Lớp 12</option>
+                                </select>
+                            </div>
+                        </div>
 
-        <label>Giới tính:</label>
-        <input type="radio" id="nam" name="gioitinh" value="nam">
-        <label for="nam">Nam</label>
-        <input type="radio" id="nu" name="gioitinh" value="nu">
-        <label for="nu">Nữ</label>
-        <input type="radio" id="khac" name="gioitinh" value="khac">
-        <label for="khac">Khác</label><br><br>
+                        <div class="form-group">
+                            <label>Giới tính</label>
+                            <div class="radio-group-container">
+                                <label class="radio-label">
+                                    <input type="radio" id="nam" name="gioitinh" value="nam">
+                                    <span>Nam</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" id="nu" name="gioitinh" value="nu">
+                                    <span>Nữ</span>
+                                </label>
+                                <label class="radio-label">
+                                    <input type="radio" id="khac" name="gioitinh" value="khac">
+                                    <span>Khác</span>
+                                </label>
+                            </div>
+                        </div>
 
-        <label>Sở thích công nghệ:</label><br>
-        <input type="checkbox" id="web" name="sothich" value="web">
-        <label for="web">Web</label>
-        <input type="checkbox" id="ai" name="sothich" value="ai">
-        <label for="ai">AI</label>
-        <input type="checkbox" id="robotics" name="sothich" value="robotics">
-        <label for="robotics">Robotics</label>
-        <input type="checkbox" id="iot" name="sothich" value="iot">
-        <label for="iot">IoT</label><br><br>
+                        <div class="form-group">
+                            <label for="avatar">Ảnh đại diện</label>
+                            <div class="file-input-wrapper">
+                                <div class="file-upload-visual">
+                                    <span class="upload-icon">🖼️</span>
+                                    <span class="upload-text">Chọn hoặc kéo thả ảnh vào đây</span>
+                                </div>
+                                <input type="file" id="avatar" name="avatar">
+                            </div>
+                        </div>
+                    </fieldset>
 
-        <label for="lydo">Lý do tham gia:</label><br>
-        <textarea id="lydo" name="lydo" rows="4" cols="50"></textarea><br><br>
+                    <fieldset class="form-section">
+                        <legend>Thông tin đăng ký</legend>
+                        <div class="form-group">
+                            <label>Sở thích công nghệ</label>
+                            <div class="checkbox-group-container">
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="web" name="sothich" value="web">
+                                    <span>Web Development</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="ai" name="sothich" value="ai">
+                                    <span>Trí tuệ nhân tạo (AI)</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="robotics" name="sothich" value="robotics">
+                                    <span>Robotics</span>
+                                </label>
+                                <label class="checkbox-label">
+                                    <input type="checkbox" id="iot" name="sothich" value="iot">
+                                    <span>Internet of Things (IoT)</span>
+                                </label>
+                            </div>
+                        </div>
 
-        <label for="avatar">Chọn ảnh đại diện:</label>
-        <input type="file" id="avatar" name="avatar"><br><br>
+                        <div class="form-group">
+                            <label for="lydo">Lý do tham gia</label>
+                            <textarea id="lydo" name="lydo" rows="3"
+                                placeholder="Chia sẻ lý do bạn muốn tham gia CLB..."></textarea>
+                        </div>
+                    </fieldset>
 
-        <input type="submit" value="Đăng ký">
-        <input type="reset" value="Làm lại">
-    </form>
-
-    <br>
-    <a href="index.html">Quay lại Trang chủ</a>
+                    <div class="form-actions">
+                        <input type="submit" value="Đăng ký ngay">
+                        <input type="reset" value="Làm lại">
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
 </body>
 
 </html>
